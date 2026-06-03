@@ -1,0 +1,14 @@
+{
+  "name": "dtiwul-mbak-ina",
+  "version": "1.0.0",
+  "description": "Website SPA d'Tiwul Ayu Mbak Ina",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
