@@ -103,8 +103,8 @@
         <!-- Navbar Actions (Cart & Mobile Toggle) -->
         <div class="flex items-center space-x-4">
           <!-- Cart Icon Trigger (Desktop & Mobile) -->
-          <button id="cart-btn" class="relative p-2.5 rounded-full bg-white text-stone-700 border border-stone-200 shadow-sm hover:text-white hover:bg-primary hover:border-primary transition-custom cursor-pointer" aria-label="Buka Keranjang Belanja">
-            <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <button id="cart-btn" class="relative p-2.5 rounded-full bg-white text-stone-700 border border-stone-200 shadow-sm hover:text-white hover:bg-primary hover:border-primary transition-custom cursor-pointer flex items-center justify-center" aria-label="Buka Keranjang Belanja">
+            <svg class="h-6 w-6 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
             </svg>
             <!-- Badge Count -->
@@ -139,7 +139,7 @@
   <section id="home" class="relative min-h-[92vh] flex items-center justify-center pt-24 pb-12 overflow-hidden bg-stone-900">
     <!-- Hero Background Cover Photo -->
     <div class="absolute inset-0 z-0">
-      <img src="assets/dtiwulmbakina.jpeg" alt="Tumpeng d'Tiwul Ayu Mbak Ina Premium" class="w-full h-full object-cover object-center opacity-45 scale-105 select-none pointer-events-none animate-pulse-slow">
+      <img src="assets/dtiwulmbakina.jpeg" alt="Tumpeng d'Tiwul Ayu Mbak Ina Premium" class="w-full h-full object-cover object-center opacity-45 scale-105 select-none pointer-events-none">
       <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-900/80 to-stone-950/90"></div>
     </div>
 
@@ -163,8 +163,8 @@
       
       <!-- Action Buttons -->
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#menu" class="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary-dark text-white rounded-full font-bold shadow-lg shadow-orange-950/40 transition-custom transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-2 cursor-pointer">
-          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+        <a href="#menu" class="w-full sm:w-auto px-8 py-4 bg-primary hover:bg-primary-dark text-white rounded-full font-bold shadow-lg shadow-orange-950/40 transition-custom transform hover:-translate-y-0.5 text-center flex items-center justify-center gap-2.5 cursor-pointer">
+          <svg class="h-5 w-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m3-3H9m12 0a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
           Pilih Varian Rasa
@@ -276,7 +276,7 @@
   </section>
 
 
-  <!-- ==================== MENU SECTION (CORE CATALOG) ==================== -->
+  <!-- ==================== MENU SECTION ==================== -->
   <section id="menu" class="py-20 bg-white scroll-mt-16">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
@@ -335,38 +335,37 @@
       <!-- Layout Container -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Info Column -->
+        <!-- Info Column (REVISION: Simple text area instead of boxes, added WA Free Ongkir CTA) -->
         <div class="lg:col-span-7">
           <span class="text-primary font-bold text-sm tracking-wider uppercase">Layanan Pengiriman</span>
-          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-stone-900 mt-1 mb-6">
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-stone-900 mt-1 mb-5">
             Jangkauan Delivery Area Kami
           </h2>
-          <p class="text-stone-600 leading-relaxed text-sm sm:text-base mb-8">
-            Kami siap mengantarkan d'Tiwul Ayu Mbak Ina dalam kondisi hangat ke daerah Anda. Pengiriman mencakup beberapa kabupaten strategis di sekitar Kudus dengan tarif ongkos kirim bersahabat.
+          <p class="text-stone-600 leading-relaxed text-sm sm:text-base mb-6">
+            Kami siap mengantarkan d'Tiwul Ayu Mbak Ina dalam kondisi hangat ke daerah Anda. Pengiriman mencakup beberapa kabupaten strategis berikut:
           </p>
 
-          <!-- Delivery Badges -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 mb-8">
-            <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-stone-200 shadow-sm">
-              <span class="text-xl">📍</span>
-              <span class="font-bold text-stone-800 text-sm">Kudus</span>
-            </div>
-            <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-stone-200 shadow-sm">
-              <span class="text-xl">📍</span>
-              <span class="font-bold text-stone-800 text-sm">Pati</span>
-            </div>
-            <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-stone-200 shadow-sm">
-              <span class="text-xl">📍</span>
-              <span class="font-bold text-stone-800 text-sm">Demak</span>
-            </div>
-            <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-stone-200 shadow-sm">
-              <span class="text-xl">📍</span>
-              <span class="font-bold text-stone-800 text-sm">Jepara</span>
-            </div>
-            <div class="flex items-center space-x-3 bg-white p-3 rounded-xl border border-stone-200 shadow-sm">
-              <span class="text-xl">📍</span>
-              <span class="font-bold text-stone-800 text-sm">Purwodadi</span>
-            </div>
+          <!-- Delivery Plain Text (REVISION 3: Simple & Clean) -->
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-8 text-stone-800 font-bold text-base sm:text-lg select-none">
+            <span>📍 Kudus</span>
+            <span class="text-stone-300">•</span>
+            <span>Pati</span>
+            <span class="text-stone-300">•</span>
+            <span>Demak</span>
+            <span class="text-stone-300">•</span>
+            <span>Jepara</span>
+            <span class="text-stone-300">•</span>
+            <span>Purwodadi</span>
+          </div>
+
+          <!-- WA Free Ongkir CTA (REVISION 1: Inquire free shipping, REVISION 2: Icon alignment) -->
+          <div class="flex">
+            <a href="https://wa.me/6285842138807?text=Halo%20Mbak%20Ina%2C%20mau%20tanya%20apakah%20untuk%20pengiriman%20ke%20daerah%20saya%20bisa%20free%20ongkir%20ya%3F%20Terima%20kasih." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 bg-leaf hover:bg-leaf-dark text-white font-bold rounded-2xl shadow-md transition-custom text-sm cursor-pointer select-none">
+              <svg class="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.25 8.477 3.517 2.266 2.268 3.512 5.279 3.512 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.734-1.458L0 24zm6.09-3.792l.332.196c1.7.101 3.238.514 4.8.514 5.39 0 9.774-4.382 9.778-9.774.002-2.613-1.012-5.07-2.859-6.918C16.51 2.378 14.053 1.36 11.442 1.36c-5.396 0-9.78 4.383-9.784 9.775 0 2.119.552 4.185 1.597 5.973l.216.368-1.06 3.872 3.962-1.038zM17.43 14.94c-.29-.145-1.716-.847-1.982-.942-.266-.096-.46-.145-.654.145-.194.29-.75 1.054-.92 1.248-.17.194-.338.218-.627.072-1.716-.847-2.883-1.498-3.923-3.29-.276-.475.276-.44.79-.1.464-.302.51-.51.1-.387-.145-.29-.58-1.4-.794-1.916-.208-.503-.436-.436-.6-.436-.15-.006-.324-.006-.5-.006-.176 0-.464.066-.708.332-.244.266-.93.909-.93 2.215s.95 2.58 1.08 2.76c.13.18 1.87 2.855 4.53 4.004.63.27 1.12.43 1.51.55.63.2 1.2.17 1.66.1.51-.08 1.56-.64 1.78-1.25.22-.61.22-1.13.15-1.24-.07-.1-.26-.15-.55-.29z" />
+              </svg>
+              Tanya Layanan Free Ongkir
+            </a>
           </div>
         </div>
 
@@ -397,7 +396,7 @@
             
             <div class="flex items-center gap-3">
               <span class="text-xs bg-white/10 px-3 py-1 rounded-full text-white/90">Syarat DP Otomatis:</span>
-              <span class="text-xs font-bold text-yellow-300">Min. 10 Pcs / Rp 250k</span>
+              <span class="text-xs font-bold text-yellow-300">Minimum 10 Pcs</span>
             </div>
           </div>
         </div>
@@ -428,7 +427,7 @@
         <div class="lg:col-span-5 flex flex-col justify-between bg-stone-50 p-8 sm:p-10 rounded-3xl border border-stone-200">
           
           <div class="space-y-6">
-            <!-- Address Item -->
+            <!-- Address Item (REVISION 4: Modernized Titles switching font-heading to font-body/sans) -->
             <div class="flex items-start space-x-4">
               <div class="bg-orange-100 text-primary p-3 rounded-xl shrink-0 mt-1">
                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -437,14 +436,14 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-heading font-bold text-stone-900 text-lg">Alamat Toko</h4>
+                <h4 class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">Alamat Toko</h4>
                 <p class="text-stone-600 text-sm leading-relaxed mt-1">
                   Jl. Raya Tulis - Prambatan, Bonalas, Besito, Kec. Gebog, Kabupaten Kudus.
                 </p>
               </div>
             </div>
 
-            <!-- Instagram Item -->
+            <!-- Instagram Item (REVISION 4: Modernized Titles) -->
             <div class="flex items-start space-x-4">
               <div class="bg-pink-100 text-pink-600 p-3 rounded-xl shrink-0 mt-1">
                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -453,7 +452,7 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-heading font-bold text-stone-900 text-lg">Instagram Official</h4>
+                <h4 class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">Instagram Official</h4>
                 <a href="https://instagram.com/dtiwulmbakina" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-pink-600 hover:text-pink-700 font-semibold text-sm mt-1 transition-custom">
                   @dtiwulmbakina
                   <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -463,7 +462,7 @@
               </div>
             </div>
 
-            <!-- Facebook Item (REVISION) -->
+            <!-- Facebook Item (REVISION 4: Modernized Titles) -->
             <div class="flex items-start space-x-4">
               <div class="bg-blue-100 text-blue-600 p-3 rounded-xl shrink-0 mt-1">
                 <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
@@ -471,7 +470,7 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-heading font-bold text-stone-900 text-lg">Facebook Official</h4>
+                <h4 class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">Facebook Official</h4>
                 <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-semibold text-sm mt-1 transition-custom">
                   Mbak Ina
                   <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -481,7 +480,7 @@
               </div>
             </div>
 
-            <!-- WhatsApp Item -->
+            <!-- WhatsApp Item (REVISION 4: Modernized Titles) -->
             <div class="flex items-start space-x-4">
               <div class="bg-green-100 text-leaf p-3 rounded-xl shrink-0 mt-1">
                 <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -489,7 +488,7 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-heading font-bold text-stone-900 text-lg">Hubungi Telepon / WA</h4>
+                <h4 class="font-bold text-stone-900 text-base sm:text-lg tracking-tight">Hubungi Telepon / WA</h4>
                 <a href="https://wa.me/6285842138807" target="_blank" rel="noopener noreferrer" class="text-stone-600 hover:text-primary font-semibold text-sm mt-1 transition-custom block">
                   +62 858-4213-8807
                 </a>
@@ -497,16 +496,16 @@
             </div>
           </div>
 
-          <!-- Quick Action Maps Button -->
+          <!-- Quick Action Maps Button (REVISION 5: Removed map emoji for clean aesthetic) -->
           <div class="mt-8 pt-6 border-t border-stone-200">
-            <a href="https://share.google/wQ9JJLgZzqJaylCr3" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-6 bg-stone-900 text-white font-bold rounded-xl flex items-center justify-center gap-2 hover:bg-stone-850 transition-custom shadow-md cursor-pointer">
-              🗺️ Rute Navigasi Google Maps
+            <a href="https://share.google/wQ9JJLgZzqJaylCr3" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-6 bg-stone-900 text-white font-bold rounded-xl flex items-center justify-center gap-2 hover:bg-stone-850 transition-custom shadow-md cursor-pointer text-sm">
+              Buka di Google Maps
             </a>
           </div>
 
         </div>
 
-        <!-- Google Maps Iframe (REVISION: Interactive Embedded Maps) -->
+        <!-- Google Maps Iframe -->
         <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-stone-200 relative min-h-[380px] h-full shadow-sm bg-stone-100">
           <iframe 
             src="https://maps.google.com/maps?q=Jl.%20Raya%20Tulis%20-%20Prambatan,%20Bonalas,%20Besito,%20Kec.%20Gebog,%20Kabupaten%20Kudus&t=&z=16&ie=UTF8&iwloc=&output=embed" 
@@ -540,7 +539,7 @@
           </div>
         </div>
         
-        <!-- Social Medias (REVISION: FB icon added) -->
+        <!-- Social Medias -->
         <div class="flex items-center space-x-3 justify-center">
           <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="p-2.5 rounded-full bg-stone-800 hover:bg-blue-600 hover:text-white text-stone-400 transition-custom" aria-label="Kunjungi Facebook d'Tiwul Mbak Ina">
             <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
@@ -604,7 +603,7 @@
       <!-- RENDERED DYNAMICALLY BY JAVASCRIPT -->
     </div>
 
-    <!-- Drawer Footer Calculations -->
+    <!-- Drawer Footer Calculations (REVISION: Hides all pricing calculations) -->
     <div class="p-6 border-t border-stone-100 bg-stone-50 space-y-5" id="cart-footer">
       
       <!-- Opsi Tambahan (Mix Rasa Checkbox) -->
@@ -613,8 +612,7 @@
           <input type="checkbox" id="mix-rasa-checkbox" class="mt-1 h-5 w-5 text-primary border-stone-300 rounded focus:ring-primary focus:ring-2 cursor-pointer">
           <div>
             <span class="text-sm font-bold text-stone-950 flex items-center gap-1.5">
-              🌈 Mix Rasa
-              <span class="text-[10px] px-2 py-0.5 bg-amber-100 text-primary rounded-full font-extrabold">+Rp 2.000 / Box</span>
+              🌈 Request Mix Rasa
             </span>
             <p class="text-[11px] text-stone-500 mt-0.5">
               Dapatkan aneka taburan rasa tergabung dalam satu box tiwul Anda.
@@ -628,25 +626,9 @@
         <!-- RENDERED BY JAVASCRIPT -->
       </div>
 
-      <!-- Pricing Summary -->
-      <div class="space-y-2 text-sm text-stone-600">
-        <div class="flex justify-between">
-          <span>Subtotal Item:</span>
-          <span class="font-bold text-stone-900" id="cart-subtotal">Rp 0</span>
-        </div>
-        <div class="flex justify-between" id="cart-mix-row">
-          <span>Biaya Tambahan Mix Rasa:</span>
-          <span class="font-bold text-stone-900" id="cart-mix-price">Rp 0</span>
-        </div>
-        <div class="flex justify-between text-base font-extrabold text-stone-950 pt-2 border-t border-stone-200">
-          <span>Total Belanja:</span>
-          <span class="text-primary text-lg" id="cart-grandtotal">Rp 0</span>
-        </div>
-      </div>
-
-      <!-- Checkout CTA Button -->
-      <button id="checkout-btn" class="w-full py-4 bg-leaf hover:bg-leaf-dark text-white text-center font-bold rounded-2xl flex items-center justify-center gap-2.5 transition-custom shadow-md cursor-pointer">
-        <svg class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+      <!-- Checkout CTA Button (REVISION 2: Perfect vertical/horizontal icon alignment) -->
+      <button id="checkout-btn" class="w-full py-4 bg-leaf hover:bg-leaf-dark text-white text-center font-bold rounded-2xl flex items-center justify-center gap-2.5 transition-custom shadow-md cursor-pointer select-none">
+        <svg class="h-5 w-5 fill-current shrink-0" viewBox="0 0 24 24">
           <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.25 8.477 3.517 2.266 2.268 3.512 5.279 3.512 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.734-1.458L0 24zm6.09-3.792l.332.196c1.7.101 3.238.514 4.8.514 5.39 0 9.774-4.382 9.778-9.774.002-2.613-1.012-5.07-2.859-6.918C16.51 2.378 14.053 1.36 11.442 1.36c-5.396 0-9.78 4.383-9.784 9.775 0 2.119.552 4.185 1.597 5.973l.216.368-1.06 3.872 3.962-1.038zM17.43 14.94c-.29-.145-1.716-.847-1.982-.942-.266-.096-.46-.145-.654.145-.194.29-.75 1.054-.92 1.248-.17.194-.338.218-.627.072-1.716-.847-2.883-1.498-3.923-3.29-.276-.475.276-.44.79-.1.464-.302.51-.51.1-.387-.145-.29-.58-1.4-.794-1.916-.208-.503-.436-.436-.6-.436-.15-.006-.324-.006-.5-.006-.176 0-.464.066-.708.332-.244.266-.93.909-.93 2.215s.95 2.58 1.08 2.76c.13.18 1.87 2.855 4.53 4.004.63.27 1.12.43 1.51.55.63.2 1.2.17 1.66.1.51-.08 1.56-.64 1.78-1.25.22-.61.22-1.13.15-1.24-.07-.1-.26-.15-.55-.29z" />
         </svg>
         Pesan Sekarang via WhatsApp
@@ -656,9 +638,9 @@
   </div>
 
 
-  <!-- ==================== FLOATING CART BUTTON FOR MOBILE (REVISION) ==================== -->
+  <!-- ==================== FLOATING CART BUTTON FOR MOBILE ==================== -->
   <button id="mobile-floating-cart" class="fixed bottom-6 right-6 z-40 md:hidden p-4 rounded-full bg-primary text-white shadow-xl hover:bg-primary-dark transition-all duration-300 scale-0 transform cursor-pointer flex items-center justify-center border-2 border-white/20" aria-label="Buka Keranjang Belanja">
-    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+    <svg class="h-6 w-6 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
       <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 10-7.5 0v4.5m11.356-1.993l1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 01-1.12-1.243l1.264-12A1.125 1.125 0 015.513 7.5h12.974c.576 0 1.059.435 1.119 1.007zM8.625 10.5a.375.375 0 11-.75 0 .375.375 0 01.75 0zm7.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
     </svg>
     <span id="mobile-cart-badge" class="absolute -top-1 -right-1 bg-leaf text-white font-bold text-[10px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-white">0</span>
@@ -667,7 +649,7 @@
 
   <!-- ==================== JAVASCRIPT LOGIC ==================== -->
   <script>
-    // ==================== 1. DATABASE MENU & HARGA ====================
+    // ==================== 1. DATABASE MENU ====================
     const MENU = [
       { id: 1, name: "Gula Merah (Gulmer)", price: 25000, bestSeller: true, image: "assets/dtiwul ayu potret.jpeg", category: "klasik" },
       { id: 2, name: "Coklat", price: 25000, bestSeller: true, image: "assets/dtiwul coklat.jpeg", category: "klasik" },
@@ -715,14 +697,10 @@
     const cartItemsContainer = document.getElementById('cart-items-container');
     
     const mixRasaCheckbox = document.getElementById('mix-rasa-checkbox');
-    const cartSubtotalEl = document.getElementById('cart-subtotal');
-    const cartMixPriceEl = document.getElementById('cart-mix-price');
-    const cartGrandtotalEl = document.getElementById('cart-grandtotal');
     const checkoutBtn = document.getElementById('checkout-btn');
     const dpAlert = document.getElementById('dp-alert');
     const cartFooter = document.getElementById('cart-footer');
     const mixRasaContainer = document.getElementById('mix-rasa-container');
-    const cartMixRow = document.getElementById('cart-mix-row');
     
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
@@ -773,13 +751,8 @@
     });
 
     // ==================== 5. RENDERING UTILITIES ====================
-    
-    // Format Number to Rupiah (IDR) currency
-    function formatIDR(num) {
-      return 'Rp ' + num.toLocaleString('id-ID');
-    }
 
-    // Render Menu Items on screen (REVISION: No prices displayed on cards)
+    // Render Menu Items on screen (No prices displayed on cards)
     function renderMenu() {
       // Filter array
       const filteredMenu = MENU.filter(item => {
@@ -899,19 +872,14 @@
     cartCloseBtn.addEventListener('click', closeCart);
     cartDrawerBackdrop.addEventListener('click', closeCart);
 
-    // Calculate subtotal, quantities, and grand total
+    // Calculate subtotal, quantities (No pricing details)
     function updateCartCalculations() {
-      let subtotal = 0;
       let totalQty = 0;
 
       Object.keys(cart).forEach(id => {
         const qty = cart[id];
         if (qty > 0) {
-          const item = MENU.find(m => m.id == id);
-          if (item) {
-            subtotal += item.price * qty;
-            totalQty += qty;
-          }
+          totalQty += qty;
         }
       });
 
@@ -921,7 +889,7 @@
         cartBadge.classList.remove('scale-0');
         cartBadge.classList.add('scale-100');
 
-        // Mobile Floating Cart Button visibility & animation (REVISION)
+        // Mobile Floating Cart Button
         mobileCartBadge.innerText = totalQty;
         mobileFloatingCart.classList.remove('scale-0', 'pointer-events-none');
         mobileFloatingCart.classList.add('scale-100');
@@ -929,45 +897,29 @@
         cartBadge.classList.remove('scale-100');
         cartBadge.classList.add('scale-0');
 
-        // Hide mobile floating button (REVISION)
+        // Hide mobile floating button
         mobileFloatingCart.classList.remove('scale-100');
         mobileFloatingCart.classList.add('scale-0', 'pointer-events-none');
       }
 
-      // Mix rasa pricing calculation (+Rp 2000 per box)
-      const isMixSelected = mixRasaCheckbox.checked;
-      const mixPrice = isMixSelected ? (totalQty * 2000) : 0;
-      const grandTotal = subtotal + mixPrice;
-
-      // Update pricing DOM
-      cartSubtotalEl.innerText = formatIDR(subtotal);
-      cartMixPriceEl.innerText = formatIDR(mixPrice);
-      cartGrandtotalEl.innerText = formatIDR(grandTotal);
-
-      // Hide / show Mix Rasa row and calculations based on selections
+      // Hide / show Footer areas based on selections
       if (totalQty > 0) {
         cartFooter.classList.remove('hidden');
         mixRasaContainer.classList.remove('hidden');
-        if (isMixSelected) {
-          cartMixRow.classList.remove('hidden');
-        } else {
-          cartMixRow.classList.add('hidden');
-        }
       } else {
         cartFooter.classList.add('hidden');
         mixRasaContainer.classList.add('hidden');
-        cartMixRow.classList.add('hidden');
       }
 
-      // DP Pengecekan Kuantitas Trigger (10+ pcs atau >= Rp 250.000)
-      const needsDP = totalQty >= 10 || grandTotal >= 250000;
+      // DP Pengecekan Kuantitas Trigger (10+ pcs)
+      const needsDP = totalQty >= 10;
       if (needsDP && totalQty > 0) {
         dpAlert.className = "rounded-xl p-3.5 text-xs bg-amber-50 text-amber-800 border border-amber-200 flex items-start space-x-2.5";
         dpAlert.innerHTML = `
           <span class="text-sm shrink-0">ℹ️</span>
           <div>
             <strong class="font-bold block">Ketentuan DP Terpicu:</strong>
-            <span class="leading-relaxed mt-0.5 block">Karena pesanan berjumlah ${totalQty} pcs atau total belanja di atas Rp 250.000, sistem menyisipkan ketentuan DP pada pesan WhatsApp Anda.</span>
+            <span class="leading-relaxed mt-0.5 block">Karena pesanan berjumlah ${totalQty} pcs (pesanan skala besar), sistem menyisipkan ketentuan DP pada pesan WhatsApp Anda.</span>
           </div>
         `;
         dpAlert.classList.remove('hidden');
@@ -976,7 +928,7 @@
       }
     }
 
-    // Render cart items list inside the drawer (Keep price displays here so user sees costs)
+    // Render cart items list inside the drawer (REVISION: Hides all item prices)
     function renderCartItems() {
       cartItemsContainer.innerHTML = '';
       
@@ -1002,7 +954,6 @@
       cartItemIds.forEach(id => {
         const item = MENU.find(m => m.id == id);
         const qty = cart[id];
-        const itemTotal = item.price * qty;
 
         const cartItemEl = document.createElement('div');
         cartItemEl.className = "flex items-center space-x-4 bg-stone-50 p-4 rounded-xl border border-stone-200/50 shadow-xs relative transition-custom";
@@ -1011,8 +962,7 @@
           
           <div class="flex-1 min-w-0">
             <h4 class="font-bold text-stone-900 text-sm truncate" title="${item.name}">${item.name}</h4>
-            <p class="text-xs text-primary font-semibold mt-0.5">${formatIDR(item.price)}</p>
-            <p class="text-xs text-stone-500 mt-1 font-bold">${formatIDR(itemTotal)}</p>
+            <span class="text-xs text-stone-500 mt-1 block">Pesanan Anda</span>
           </div>
           
           <!-- Controls -->
@@ -1066,42 +1016,37 @@
       if (activeItems.length === 0) return;
 
       const orderList = [];
-      let subtotal = 0;
       let totalQty = 0;
 
       activeItems.forEach(id => {
         const item = MENU.find(m => m.id == id);
         const qty = cart[id];
-        const itemTotal = item.price * qty;
-        subtotal += itemTotal;
         totalQty += qty;
         
-        // Append product item details
-        orderList.push(`- ${item.name} (x${qty}) = Rp ${itemTotal.toLocaleString('id-ID')}`);
+        // Append product item details (No prices listed)
+        orderList.push(`- ${item.name} (x${qty})`);
       });
 
       const isMix = mixRasaCheckbox.checked;
-      const mixPrice = isMix ? (totalQty * 2000) : 0;
-      const grandTotal = subtotal + mixPrice;
-
       if (isMix) {
-        orderList.push(`- Tambahan Mix Rasa (x${totalQty}) = Rp ${mixPrice.toLocaleString('id-ID')}`);
+        orderList.push(`- Request Mix Rasa: Ya`);
       }
 
-      // Generate WhatsApp formatted text message
+      // Generate WhatsApp formatted text message asking for price and shipping cost
       let message = `Halo Mbak Ina, saya mau pesan d'Tiwul Ayu:\n`;
       orderList.forEach(line => {
         message += `${line}\n`;
       });
-      message += `\nTotal Belanja: Rp ${grandTotal.toLocaleString('id-ID')}`;
+      
+      message += `\nKira-kira total harga dan ongkirnya berapa ya Mbak?`;
 
-      // DP Rule Trigger logic: total items >= 10 OR grandTotal >= 250000
-      const needsDP = totalQty >= 10 || grandTotal >= 250000;
+      // DP Rule Trigger logic: total items >= 10
+      const needsDP = totalQty >= 10;
       if (needsDP) {
         message += `\n\n*Catatan: Karena ini pesanan skala besar, saya siap membayar DP terlebih dahulu sesuai ketentuan.*`;
       }
 
-      message += `\n\nMohon info ketersediaan dan ongkirnya ya Mbak. Terima kasih!`;
+      message += `\n\nMohon info ketersediaan ya Mbak. Terima kasih!`;
 
       // Generate fully encoded URI WhatsApp API link
       const waNumber = "+6285842138807";
